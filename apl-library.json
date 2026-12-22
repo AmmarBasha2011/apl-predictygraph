@@ -1,0 +1,20 @@
+{
+  "name": "predictygraph",
+  "package": "predictygraph",
+  "version": "1.0.0",
+  "title": "مكتبة predictygraph للغة APL",
+  "description": "مكتبة predictygraph للغة APL. كلمات عربية للغة APL تلف حزمة predictygraph.",
+  "entry": "predictygraph_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "predictygraph"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "predictygraph"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-predictygraph"
+}
