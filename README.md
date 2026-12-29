@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة predictygraph للغة APL
 
 مكتبة predictygraph للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `predictygraph`.
